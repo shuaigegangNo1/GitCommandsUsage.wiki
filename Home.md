@@ -1,7 +1,7 @@
-1. ****Welcome to the GitCommandsUsage wiki!****
+### ****GitCommandsUsage Instructions****
 
 echo "# GitCommandsUsage" >> README.md
-
+create a new repository on the command line
 * git init
 * git add yourProject
 * git commit -m "first commit"
