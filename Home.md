@@ -1,9 +1,9 @@
-****Welcome to the GitCommandsUsage wiki!****
+1. ****Welcome to the GitCommandsUsage wiki!****
 
 echo "# GitCommandsUsage" >> README.md
 
-git init
-git add yourProject
-git commit -m "first commit"
-git remote add origin https://github.com/username/GitCommandsUsage.git
-git push -u origin master
+1. git init
+2. git add yourProject
+3. git commit -m "first commit"
+4. git remote add origin https://github.com/username/GitCommandsUsage.git
+5. git push -u origin master
